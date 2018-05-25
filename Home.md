@@ -5,11 +5,11 @@
 `</repository>`
 
 ## Example dependency:		
-<dependency>
-	<groupId>no.imr.sea2data</groupId>
-	<artifactId>Formats</artifactId>
-	<version>1.0.0</version>
-	<scope>test</scope>
-</dependency>
+`<dependency>`
+	`<groupId>no.imr.sea2data</groupId>`
+	`<artifactId>Formats</artifactId>`
+	`<version>1.0.0</version>`
+	`<scope>test</scope>`
+`</dependency>`
 		
 Havent found out yet how to deliver snapshot artifacts, so use release ...
