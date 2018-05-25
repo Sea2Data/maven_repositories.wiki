@@ -1,8 +1,8 @@
 ## POM Reference to repos:
-<repository>
-  <id>sea2data_maven_repos</id>
-  <url>https://raw.githubusercontent.com/Sea2Data/maven_repositories/release/ <url>
-</repository>
+`<repository>`
+  `<id>sea2data_maven_repos</id>`
+  `<url>https://raw.githubusercontent.com/Sea2Data/maven_repositories/release/ <url>`
+`</repository>`
 
 ## Example dependency:		
 <dependency>
